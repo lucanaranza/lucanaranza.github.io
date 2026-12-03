@@ -1,26 +1,128 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML>
+<!--
+	Arcana by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
 <html>
-<head>
-    <title>Work in Progress</title>
-    <style>
-        body {
-            margin: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background: #1a1a1a;
-            font-family: sans-serif;
-            color: #fff;
-        }
-        h1 {
-            font-size: 2rem;
-            opacity: 0.6;
-            letter-spacing: 0.1em;
-        }
-    </style>
-</head>
-<body>
-    <h1>Work in Progress</h1>
-</body>
+	<head>
+		<title>BVEC I — Luca Naranza</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="Luca Naranza — aerospace engineering portfolio: in-house solid rocket motors, flight avionics, GNC and the LN_Space experimental rocketry programme." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+		<link rel="icon" type="image/png" href="images/github.png">
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header">
+					<h1><a href="index.html" id="logo">Luca Naranza — Aerospace Engineering</a></h1>
+					<nav id="nav">
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li class="current"><a href="bvec1.html">Projects</a><ul><li><a href="bvec1.html">BVEC I</a></li><li><a href="bvec2.html">BVEC II</a></li></ul></li>
+							<li><a href="propulsion.html">Propulsion</a></li>
+							<li><a href="avionics.html">Avionics</a></li>
+							<li><a href="contact.html">About &amp; Contact</a></li>
+						</ul>
+					</nav>
+				</div>
+
+
+			<!-- Main -->
+				<section class="wrapper style1">
+					<div class="container">
+						<div id="content">
+							<article>
+
+								<header>
+									<h2>BVEC I <span class="badge done">Flown</span></h2>
+									<p>A fully in-house high-power rocket, designed from scratch with Vectoring Space.</p>
+								</header>
+
+								<ul class="stats"><li><span class="value">~200 m</span><span class="label">apogee</span></li><li><span class="value">~20 m</span><span class="label">error vs. predicted apogee</span></li><li><span class="value">~6 months</span><span class="label">design to flight</span></li><li><span class="value">100 %</span><span class="label">in-house: motor, avionics, recovery, GS</span></li></ul>
+
+								<h3>The project</h3>
+								<p>BVEC I was the first vehicle of Vectoring Space, the independent rocketry team of four I co-ran as CTO.
+								Every subsystem was designed and built by the team: the KNSB motor and its test stand, the avionics and flight software,
+								the recovery system and the ground station. It took about six months of work, with strict casting procedures for the propellant
+								and structural and load calculations for the airframe.</p>
+
+								<div class="fig-row">
+									<figure class="fig"><img src="images/Flight-Vehicles/photo_2026-06-13_15-27-19.jpg" alt="The vehicle before flight." loading="lazy" /><figcaption>The vehicle before flight.</figcaption></figure>
+									<figure class="fig"><img src="images/Flight-Vehicles/avionics_rocketr.jpg" alt="Airframe and avionics bay." loading="lazy" /><figcaption>Airframe and avionics bay.</figcaption></figure>
+								</div>
+
+								<h3>Flight result</h3>
+								<p>The flight was nominal. Apogee came within about 20&nbsp;m of the simulated prediction, and the recovery logic
+								(barometric apogee detection with a timer backup) deployed exactly as programmed.</p>
+
+								<h3>What I would do differently</h3>
+								<p>The avionics flew on a hand-wired perfboard with an nRF24 link at 50&nbsp;Hz. It worked, but it was fragile and
+								had to be rebuilt for every rocket. That is why BVEC II moves to a reusable carrier PCB, better sensors and a
+								long-range 868&nbsp;MHz LoRa link (see <a href="avionics.html">Avionics</a>).</p>
+
+							</article>
+						</div>
+					</div>
+				</section>
+
+
+			<!-- Footer -->
+				<div id="footer">
+					<div class="container">
+						<div class="row">
+							<section class="col-4 col-6-narrower col-12-mobilep">
+								<h3>Projects</h3>
+								<ul class="links">
+									<li><a href="bvec1.html">BVEC I — flown</a></li>
+									<li><a href="bvec2.html">BVEC II — in development</a></li>
+								</ul>
+							</section>
+							<section class="col-4 col-6-narrower col-12-mobilep">
+								<h3>Engineering</h3>
+								<ul class="links">
+									<li><a href="propulsion.html">Solid propulsion</a></li>
+									<li><a href="avionics.html">Avionics &amp; ground station</a></li>
+								</ul>
+							</section>
+							<section class="col-4 col-12-narrower">
+								<h3>Let's connect</h3>
+								<ul class="links">
+									<li><a href="mailto:lucanaranza@gmail.com">lucanaranza@gmail.com</a></li>
+									<li><a href="https://www.linkedin.com/in/luca-naranza/">LinkedIn</a></li>
+									<li><a href="contact.html">About me</a></li>
+								</ul>
+							</section>
+						</div>
+					</div>
+
+					<ul class="icons">
+						<li><a href="https://www.youtube.com/@LucaNaranza" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
+						<li><a href="https://www.instagram.com/ln__space/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="https://github.com/lucanaranza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+						<li><a href="https://www.linkedin.com/in/luca-naranza/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+					</ul>
+
+					<div class="copyright">
+						<ul class="menu">
+							<li>&copy; Luca Naranza 2026</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						</ul>
+					</div>
+				</div>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.dropotron.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
 </html>

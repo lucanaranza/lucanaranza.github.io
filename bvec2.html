@@ -1,26 +1,131 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML>
+<!--
+	Arcana by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
 <html>
-<head>
-    <title>Work in Progress</title>
-    <style>
-        body {
-            margin: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background: #1a1a1a;
-            font-family: sans-serif;
-            color: #fff;
-        }
-        h1 {
-            font-size: 2rem;
-            opacity: 0.6;
-            letter-spacing: 0.1em;
-        }
-    </style>
-</head>
-<body>
-    <h1>Work in Progress</h1>
-</body>
+	<head>
+		<title>BVEC II — Luca Naranza</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="Luca Naranza — aerospace engineering portfolio: in-house solid rocket motors, flight avionics, GNC and the LN_Space experimental rocketry programme." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+		<link rel="icon" type="image/png" href="images/github.png">
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header">
+					<h1><a href="index.html" id="logo">Luca Naranza — Aerospace Engineering</a></h1>
+					<nav id="nav">
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li class="current"><a href="bvec1.html">Projects</a><ul><li><a href="bvec1.html">BVEC I</a></li><li><a href="bvec2.html">BVEC II</a></li></ul></li>
+							<li><a href="propulsion.html">Propulsion</a></li>
+							<li><a href="avionics.html">Avionics</a></li>
+							<li><a href="contact.html">About &amp; Contact</a></li>
+						</ul>
+					</nav>
+				</div>
+
+
+			<!-- Main -->
+				<section class="wrapper style1">
+					<div class="container">
+						<div id="content">
+							<article>
+
+								<header>
+									<h2>BVEC II <span class="badge">In development</span></h2>
+									<p>A ~400&nbsp;m passive vehicle that flies the new avionics before active control is added.</p>
+								</header>
+
+								<ul class="stats"><li><span class="value">~400 m</span><span class="label">target apogee</span></li><li><span class="value">~2.5 kg</span><span class="label">lift-off mass</span></li><li><span class="value">76 mm+</span><span class="label">diameter class</span></li><li><span class="value">Spring 2027</span><span class="label">target flight</span></li></ul>
+
+								<h3>Why a passive rocket first</h3>
+								<p>BVEC II has the same size and performance class as Explorer I, my active roll-control rocket, but no control surfaces.
+								Flying it first separates the failure modes: if something goes wrong, it cannot be confused with a control-law fault.
+								Explorer I will then be this same airframe, retrofitted with movable fin tabs.</p>
+
+								<h3>Flight objectives</h3>
+								<ul>
+									<li>Fly and recover the new avionics platform: sensors, state machine, logging and LoRa telemetry.</li>
+									<li>Validate the CFD drag and stability model against flight data.</li>
+									<li>Measure the natural roll caused by fin misalignment and compare it with the roll-moment model used in my roll-control simulator.</li>
+									<li>Validate the ground segment: self-built 6-element Yagi on a tracking mount, receiver and live GUI.</li>
+								</ul>
+
+								<h3>Key design choices</h3>
+								<table class="spec">
+									<tr><th>Motor</th><td>Optimised version of the BVEC I KNSB motor, characterised over 6 static fires (<a href="propulsion.html">details</a>).</td></tr>
+									<tr><th>Recovery</th><td>BVEC I system reused: it flew and worked exactly as programmed.</td></tr>
+									<tr><th>Avionics</th><td>Carrier PCB for breakout modules, ICM-20948 IMU and MS5611 barometer at 100&nbsp;Hz, in-house phase-aware sensor fusion.</td></tr>
+									<tr><th>Telemetry</th><td>868&nbsp;MHz LoRa, 45-byte binary packet at 20&nbsp;Hz, with tens of dB of link margin at 1&nbsp;km.</td></tr>
+								</table>
+
+								<p>The design is documented in a formal review series (PDR, CDR, FRR and post-flight report).</p>
+
+							</article>
+						</div>
+					</div>
+				</section>
+
+
+			<!-- Footer -->
+				<div id="footer">
+					<div class="container">
+						<div class="row">
+							<section class="col-4 col-6-narrower col-12-mobilep">
+								<h3>Projects</h3>
+								<ul class="links">
+									<li><a href="bvec1.html">BVEC I — flown</a></li>
+									<li><a href="bvec2.html">BVEC II — in development</a></li>
+								</ul>
+							</section>
+							<section class="col-4 col-6-narrower col-12-mobilep">
+								<h3>Engineering</h3>
+								<ul class="links">
+									<li><a href="propulsion.html">Solid propulsion</a></li>
+									<li><a href="avionics.html">Avionics &amp; ground station</a></li>
+								</ul>
+							</section>
+							<section class="col-4 col-12-narrower">
+								<h3>Let's connect</h3>
+								<ul class="links">
+									<li><a href="mailto:lucanaranza@gmail.com">lucanaranza@gmail.com</a></li>
+									<li><a href="https://www.linkedin.com/in/luca-naranza/">LinkedIn</a></li>
+									<li><a href="contact.html">About me</a></li>
+								</ul>
+							</section>
+						</div>
+					</div>
+
+					<ul class="icons">
+						<li><a href="https://www.youtube.com/@LucaNaranza" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
+						<li><a href="https://www.instagram.com/ln__space/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="https://github.com/lucanaranza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+						<li><a href="https://www.linkedin.com/in/luca-naranza/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+					</ul>
+
+					<div class="copyright">
+						<ul class="menu">
+							<li>&copy; Luca Naranza 2026</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						</ul>
+					</div>
+				</div>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.dropotron.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
 </html>

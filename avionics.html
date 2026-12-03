@@ -1,26 +1,132 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML>
+<!--
+	Arcana by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
 <html>
-<head>
-    <title>Work in Progress</title>
-    <style>
-        body {
-            margin: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background: #1a1a1a;
-            font-family: sans-serif;
-            color: #fff;
-        }
-        h1 {
-            font-size: 2rem;
-            opacity: 0.6;
-            letter-spacing: 0.1em;
-        }
-    </style>
-</head>
-<body>
-    <h1>Work in Progress</h1>
-</body>
+	<head>
+		<title>Avionics — Luca Naranza</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="Luca Naranza — aerospace engineering portfolio: in-house solid rocket motors, flight avionics, GNC and the LN_Space experimental rocketry programme." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+		<link rel="icon" type="image/png" href="images/github.png">
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header">
+					<h1><a href="index.html" id="logo">Luca Naranza — Aerospace Engineering</a></h1>
+					<nav id="nav">
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="bvec1.html">Projects</a><ul><li><a href="bvec1.html">BVEC I</a></li><li><a href="bvec2.html">BVEC II</a></li></ul></li>
+							<li><a href="propulsion.html">Propulsion</a></li>
+							<li class="current"><a href="avionics.html">Avionics</a></li>
+							<li><a href="contact.html">About &amp; Contact</a></li>
+						</ul>
+					</nav>
+				</div>
+
+
+			<!-- Main -->
+				<section class="wrapper style1">
+					<div class="container">
+						<div id="content">
+							<article>
+
+								<header>
+									<h2>Avionics &amp; Ground Station</h2>
+									<p>My path from a hand-wired flight computer to a reusable avionics platform for every rocket.</p>
+								</header>
+
+								<ul class="stats"><li><span class="value">100 Hz</span><span class="label">deterministic main loop</span></li><li><span class="value">8</span><span class="label">flight states</span></li><li><span class="value">2 cores</span><span class="label">control loop + SD logging task</span></li><li><span class="value">868 MHz</span><span class="label">LoRa telemetry (next)</span></li></ul>
+
+								<h3>Flight software</h3>
+								<p>The ESP32 firmware runs a fixed-rate loop with integer microsecond scheduling, a simplified Kalman filter and an eight-state
+								machine (low power, idle, armed, powered ascent, coast, parachute, descent, landed). The loop rate changes with the flight phase:
+								100&nbsp;Hz in flight, lower on the pad to save power and file size. SD logging runs as a separate task pinned to the second core,
+								so writing to the card never stalls the control loop. Ground commands (arm, disarm, manual deploy) are accepted only in safe states.</p>
+
+								<div class="fig-row">
+									<figure class="fig"><img src="images/im3.jpg" alt="Avionics bay." loading="lazy" /><figcaption>Avionics bay.</figcaption></figure>
+									<figure class="fig"><img src="images/Avionics/HZ_SPLIT_TASKS.png" alt="Main-loop frequency, measured with SD logging split into its own task." loading="lazy" /><figcaption>Main-loop frequency, measured with SD logging split into its own task.</figcaption></figure>
+								</div>
+
+								<h3>Ground station</h3>
+								<p>A custom GUI written in Processing shows the state machine, attitude, altitude, roll rate and ground track live.</p>
+								<figure class="fig"><img src="images/Avionics/Screenshot 2026-06-04 041254.png" alt="Ground-station GUI." loading="lazy" /><figcaption>Ground-station GUI.</figcaption></figure>
+
+								<h3>Timeline</h3>
+								<ul class="timeline">
+									<li><span class="when">BVEC I</span> — ESP32 on perfboard, nRF24 telemetry at 50&nbsp;Hz. It flew and the recovery logic worked as programmed, but the hand wiring was fragile and had to be redone for every rocket.</li>
+									<li><span class="when">v1.0 (2026)</span> — Multi-task firmware, GPS, SD logging on its own core, ESP-NOW telemetry and ground commands, phase-dependent loop rate.</li>
+									<li><span class="when">Now</span> — Carrier PCB designed in KiCad, ICM-20948 IMU and MS5611 barometer, in-house phase-aware sensor fusion (accelerometers are unusable as a gravity reference under thrust, and the magnetometer is distorted near the launch rail).</li>
+									<li><span class="when">Next</span> — 868&nbsp;MHz LoRa telemetry with a compact binary packet, and a self-built 6-element Yagi on a tracking mount.</li>
+									<li><span class="when">Later</span> — Custom STM32-based board, GPS in the estimation loop, sensors for thrust-vector control.</li>
+								</ul>
+
+							</article>
+						</div>
+					</div>
+				</section>
+
+
+			<!-- Footer -->
+				<div id="footer">
+					<div class="container">
+						<div class="row">
+							<section class="col-4 col-6-narrower col-12-mobilep">
+								<h3>Projects</h3>
+								<ul class="links">
+									<li><a href="bvec1.html">BVEC I — flown</a></li>
+									<li><a href="bvec2.html">BVEC II — in development</a></li>
+								</ul>
+							</section>
+							<section class="col-4 col-6-narrower col-12-mobilep">
+								<h3>Engineering</h3>
+								<ul class="links">
+									<li><a href="propulsion.html">Solid propulsion</a></li>
+									<li><a href="avionics.html">Avionics &amp; ground station</a></li>
+								</ul>
+							</section>
+							<section class="col-4 col-12-narrower">
+								<h3>Let's connect</h3>
+								<ul class="links">
+									<li><a href="mailto:lucanaranza@gmail.com">lucanaranza@gmail.com</a></li>
+									<li><a href="https://www.linkedin.com/in/luca-naranza/">LinkedIn</a></li>
+									<li><a href="contact.html">About me</a></li>
+								</ul>
+							</section>
+						</div>
+					</div>
+
+					<ul class="icons">
+						<li><a href="https://www.youtube.com/@LucaNaranza" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
+						<li><a href="https://www.instagram.com/ln__space/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="https://github.com/lucanaranza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+						<li><a href="https://www.linkedin.com/in/luca-naranza/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+					</ul>
+
+					<div class="copyright">
+						<ul class="menu">
+							<li>&copy; Luca Naranza 2026</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						</ul>
+					</div>
+				</div>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.dropotron.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
 </html>
