@@ -1,36 +1,37 @@
 <!DOCTYPE HTML>
 <!--
-	Arcana by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+	Based on Arcana by HTML5 UP (html5up.net | @ajlkn), CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Solid Propulsion — Luca Naranza</title>
+		<title>Propulsion - LN_Space</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="Luca Naranza — aerospace engineering portfolio: in-house solid rocket motors, flight avionics, GNC and the LN_Space experimental rocketry programme." />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="In-house KNSB solid rocket motor and test stands." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600;700&amp;display=swap" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<link rel="stylesheet" href="assets/css/custom.css" />
-		<link rel="icon" type="image/png" href="images/github.png">
+		<link rel="icon" type="image/png" href="images/0-Home/github.png">
 	</head>
 	<body class="is-preload">
 		<div id="page-wrapper">
 
 			<!-- Header -->
 				<div id="header">
-					<h1><a href="index.html" id="logo">Luca Naranza — Aerospace Engineering</a></h1>
 					<nav id="nav">
 						<ul>
 							<li><a href="index.html">Home</a></li>
-							<li><a href="bvec1.html">Projects</a><ul><li><a href="bvec1.html">BVEC I</a></li><li><a href="bvec2.html">BVEC II</a></li></ul></li>
-							<li class="current"><a href="propulsion.html">Propulsion</a></li>
-							<li><a href="avionics.html">Avionics</a></li>
+							<li><a href="lnspace.html">LN_Space</a><ul><li><a href="lnspace.html">Programme</a></li><li><a href="lnspace.html#vehicles">Vehicles</a></li><li><a href="bvec1.html">BVEC I</a></li><li><a href="bvec2.html">BVEC II</a></li><li><a href="explorer1.html">Explorer I</a></li><li><a href="explorer2.html">Explorer II</a></li></ul></li>
+							<li class="current"><a href="engineering.html">Engineering</a><ul><li><a href="engineering.html">Overview</a></li><li><a href="gnc.html">GNC</a></li><li><a href="propulsion.html">Propulsion</a></li><li><a href="avionics.html">Avionics</a></li><li><a href="groundstation.html">Ground Station</a></li><li><a href="aerodynamics.html">Aerodynamics</a></li><li><a href="missionanalysis.html">Mission Analysis</a></li><li><a href="recovery.html">Recovery</a></li></ul></li>
+							<li><a href="studentteams.html">Student Teams</a></li>
+							<li><a href="international.html">International</a></li>
 							<li><a href="contact.html">About &amp; Contact</a></li>
 						</ul>
 					</nav>
+					<h1 class="brand"><a href="index.html" id="logo">Luca Naranza</a></h1>
 				</div>
-
 
 			<!-- Main -->
 				<section class="wrapper style1">
@@ -43,22 +44,23 @@
 									<p>An in-house KNSB motor, from propellant casting to a characterised, reusable flight motor.</p>
 								</header>
 
-								<ul class="stats"><li><span class="value">328.4 N·s</span><span class="label">total impulse</span></li><li><span class="value">140.6 s</span><span class="label">specific impulse</span></li><li><span class="value">392 N</span><span class="label">peak thrust (202.7 N average)</span></li><li><span class="value">&lt;2 %</span><span class="label">variation over 6 static fires</span></li></ul>
+								<ul class="stats"><li><span class="value">328.4 N&middot;s</span><span class="label">total impulse</span></li><li><span class="value">140.6 s</span><span class="label">specific impulse</span></li><li><span class="value">392 N</span><span class="label">peak thrust (202.7 N average)</span></li><li><span class="value">&lt;2 %</span><span class="label">variation over 6 static fires</span></li></ul>
 
-								<div class="fig-row">
-									<figure class="fig"><img src="images/Propulsion/average.jpg" alt="Averaged thrust curve: 1.62 s burn, 43 bar peak chamber pressure, c* 1905 m/s." loading="lazy" /><figcaption>Averaged thrust curve: 1.62 s burn, 43 bar peak chamber pressure, c* 1905 m/s.</figcaption></figure>
-									<figure class="fig"><img src="images/Propulsion/2curves.jpg" alt="Two static fires overlaid: the repeatability the flight simulations rely on." loading="lazy" /><figcaption>Two static fires overlaid: the repeatability the flight simulations rely on.</figcaption></figure>
-								</div>
+								<div class="fig-row"><figure class="fig contain"><img src="images/2-Engineering/2-Propulsion/average.jpg" alt="Averaged thrust curve: 1.62 s burn, 43 bar peak chamber pressure, c* 1905 m/s." loading="lazy" /><figcaption>Averaged thrust curve: 1.62 s burn, 43 bar peak chamber pressure, c* 1905 m/s.</figcaption></figure><figure class="fig contain"><img src="images/2-Engineering/2-Propulsion/curves_comparison.jpg" alt="Two static fires overlaid: the repeatability the flight simulations rely on." loading="lazy" /><figcaption>Two static fires overlaid: the repeatability the flight simulations rely on.</figcaption></figure></div>
 
 								<h3>Development</h3>
 								<p>The motor started on BVEC I and was then optimised for BVEC II. Propellant is cast with a fixed procedure and density checks
 								on every batch, and the motor is fully reusable. Each iteration is static-fired on a test stand I built, and the thrust curve,
 								chamber pressure and characteristic velocity are reconstructed from the data.</p>
 
-								<div class="fig-row">
-									<figure class="fig"><img src="images/im2.jpg" alt="Static fire on the test stand." loading="lazy" /><figcaption>Static fire on the test stand.</figcaption></figure>
-									<figure class="fig"><img src="images/Propulsion/case.jpg" alt="Reusable motor case." loading="lazy" /><figcaption>Reusable motor case.</figcaption></figure>
-								</div>
+								<div class="fig-row"><figure class="fig"><img src="images/2-Engineering/2-Propulsion/staticfire.jpg" alt="Static fire on the test stand." loading="lazy" /><figcaption>Static fire on the test stand.</figcaption></figure><figure class="fig"><img src="images/2-Engineering/2-Propulsion/case.jpg" alt="Reusable motor case." loading="lazy" /><figcaption>Reusable motor case.</figcaption></figure></div>
+								<div class="fig-row"><figure class="fig"><img src="images/2-Engineering/2-Propulsion/staticnotte.jpg" alt="Night static fire." loading="lazy" /><figcaption>Night static fire.</figcaption></figure><figure class="fig"><img src="images/2-Engineering/2-Propulsion/staticnotte2.jpg" alt="Night static fire." loading="lazy" /><figcaption>Night static fire.</figcaption></figure></div>
+
+								<h3>Test stands</h3>
+								<p>The first stand was built for BVEC I. The new one comes with its own acquisition software and a post-processing pipeline
+								that turns each firing into thrust, impulse and chamber-pressure data.</p>
+								<figure class="fig"><img src="images/2-Engineering/2-Propulsion/old_thrust_stand.png" alt="First thrust stand." loading="lazy" /><figcaption>First thrust stand.</figcaption></figure>
+								<div class="fig-row"><figure class="fig contain"><img src="images/2-Engineering/2-Propulsion/thrust_stand_new/interface0.jpg" alt="New stand: acquisition interface." loading="lazy" /><figcaption>New stand: acquisition interface.</figcaption></figure><figure class="fig contain"><img src="images/2-Engineering/2-Propulsion/thrust_stand_new/interface2.jpg" alt="New stand: post-processing of a firing." loading="lazy" /><figcaption>New stand: post-processing of a firing.</figcaption></figure></div>
 
 								<h3>What's next</h3>
 								<p>The current motor tops out at about 420&nbsp;m on a 2.5&nbsp;kg rocket. Next is a longer motor of the same diameter,
@@ -69,49 +71,69 @@
 					</div>
 				</section>
 
-
 			<!-- Footer -->
-				<div id="footer">
+				<footer id="site-footer">
 					<div class="container">
-						<div class="row">
-							<section class="col-4 col-6-narrower col-12-mobilep">
-								<h3>Projects</h3>
-								<ul class="links">
-									<li><a href="bvec1.html">BVEC I — flown</a></li>
-									<li><a href="bvec2.html">BVEC II — in development</a></li>
-								</ul>
-							</section>
-							<section class="col-4 col-6-narrower col-12-mobilep">
-								<h3>Engineering</h3>
-								<ul class="links">
-									<li><a href="propulsion.html">Solid propulsion</a></li>
-									<li><a href="avionics.html">Avionics &amp; ground station</a></li>
-								</ul>
-							</section>
-							<section class="col-4 col-12-narrower">
-								<h3>Let's connect</h3>
-								<ul class="links">
-									<li><a href="mailto:lucanaranza@gmail.com">lucanaranza@gmail.com</a></li>
-									<li><a href="https://www.linkedin.com/in/luca-naranza/">LinkedIn</a></li>
+						<div class="cols">
+							<section>
+								<h4>Quick links</h4>
+								<ul>
+									<li><a href="index.html">Home</a></li>
+									<li><a href="lnspace.html">LN_Space</a></li>
+									<li><a href="lnspace.html#vehicles">Vehicles</a></li>
+									<li><a href="studentteams.html">Student Teams</a></li>
+									<li><a href="international.html">International</a></li>
 									<li><a href="contact.html">About me</a></li>
 								</ul>
 							</section>
+							<section>
+								<h4><a href="engineering.html">Engineering</a></h4>
+								<ul>
+									<li><a href="gnc.html">GNC</a></li>
+									<li><a href="propulsion.html">Propulsion</a></li>
+									<li><a href="avionics.html">Avionics</a></li>
+									<li><a href="groundstation.html">Ground Station</a></li>
+									<li><a href="aerodynamics.html">Aerodynamics</a></li>
+									<li><a href="missionanalysis.html">Mission Analysis</a></li>
+									<li><a href="recovery.html">Recovery</a></li>
+								</ul>
+							</section>
+							<section>
+								<h4>Socials</h4>
+								<ul>
+									<li><a href="https://www.youtube.com/@LucaNaranza">YouTube</a></li>
+									<li><a href="https://www.instagram.com/ln__space/">Instagram</a></li>
+									<li><a href="https://www.linkedin.com/in/luca-naranza/">LinkedIn</a></li>
+									<li><a href="https://github.com/lucanaranza">GitHub</a></li>
+								</ul>
+							</section>
+							<section class="contact-form">
+								<h4>Contact me</h4>
+								<p>Internships, collaborations or questions about a project: write me here, I reply by email.</p>
+								<form action="https://formsubmit.co/naranza.website@gmail.com" method="POST">
+									<input type="hidden" name="_subject" value="New message from lucanaranza.github.io" />
+									<input type="hidden" name="_template" value="table" />
+									<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" />
+									<div class="row2">
+										<input type="text" name="name" placeholder="Name" required />
+										<input type="email" name="email" placeholder="Email address" required />
+									</div>
+									<textarea name="message" placeholder="Message" required></textarea>
+									<button type="submit">Send</button>
+								</form>
+							</section>
+						</div>
+						<div class="bottom">
+							<span>&copy; 2026 Luca Naranza &middot; LN_Space &middot; Design based on <a href="http://html5up.net">HTML5 UP</a></span>
+							<ul class="icons">
+								<li><a href="https://www.youtube.com/@LucaNaranza" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
+								<li><a href="https://www.instagram.com/ln__space/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+								<li><a href="https://www.linkedin.com/in/luca-naranza/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+								<li><a href="https://github.com/lucanaranza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+							</ul>
 						</div>
 					</div>
-
-					<ul class="icons">
-						<li><a href="https://www.youtube.com/@LucaNaranza" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
-						<li><a href="https://www.instagram.com/ln__space/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-						<li><a href="https://github.com/lucanaranza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						<li><a href="https://www.linkedin.com/in/luca-naranza/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-					</ul>
-
-					<div class="copyright">
-						<ul class="menu">
-							<li>&copy; Luca Naranza 2026</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-						</ul>
-					</div>
-				</div>
+				</footer>
 
 		</div>
 
@@ -122,6 +144,7 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/site.js"></script>
 
 	</body>
 </html>

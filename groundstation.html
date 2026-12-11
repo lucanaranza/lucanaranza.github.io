@@ -1,0 +1,144 @@
+<!DOCTYPE HTML>
+<!--
+	Based on Arcana by HTML5 UP (html5up.net | @ajlkn), CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>Ground Station - LN_Space</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Self-built 868 MHz tracking Yagi, LoRa receiver and live telemetry GUI." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600;700&amp;display=swap" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+		<link rel="icon" type="image/png" href="images/0-Home/github.png">
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header">
+					<nav id="nav">
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="lnspace.html">LN_Space</a><ul><li><a href="lnspace.html">Programme</a></li><li><a href="lnspace.html#vehicles">Vehicles</a></li><li><a href="bvec1.html">BVEC I</a></li><li><a href="bvec2.html">BVEC II</a></li><li><a href="explorer1.html">Explorer I</a></li><li><a href="explorer2.html">Explorer II</a></li></ul></li>
+							<li class="current"><a href="engineering.html">Engineering</a><ul><li><a href="engineering.html">Overview</a></li><li><a href="gnc.html">GNC</a></li><li><a href="propulsion.html">Propulsion</a></li><li><a href="avionics.html">Avionics</a></li><li><a href="groundstation.html">Ground Station</a></li><li><a href="aerodynamics.html">Aerodynamics</a></li><li><a href="missionanalysis.html">Mission Analysis</a></li><li><a href="recovery.html">Recovery</a></li></ul></li>
+							<li><a href="studentteams.html">Student Teams</a></li>
+							<li><a href="international.html">International</a></li>
+							<li><a href="contact.html">About &amp; Contact</a></li>
+						</ul>
+					</nav>
+					<h1 class="brand"><a href="index.html" id="logo">Luca Naranza</a></h1>
+				</div>
+
+			<!-- Main -->
+				<section class="wrapper style1">
+					<div class="container">
+						<div id="content">
+							<article>
+
+								<header>
+									<h2>Ground Station</h2>
+									<p>A self-built ground segment for live telemetry and commands.</p>
+								</header>
+
+								<ul class="stats"><li><span class="value">868 MHz</span><span class="label">LoRa link</span></li><li><span class="value">6</span><span class="label">element Yagi, self-built</span></li><li><span class="value">20 Hz</span><span class="label">45-byte telemetry packet</span></li></ul>
+
+								<h3>Antenna and tracking</h3>
+								<p>A 6-element split-dipole Yagi for 868&nbsp;MHz, designed and simulated before building it, on an auto-tracking mount with a
+								3D-printed boom and servo drive. The receiver (ESP32 + LoRa) sits on the antenna head and relays the data over WiFi, so a laptop
+								and phones on the field can all show the rocket's data.</p>
+								<div class="fig-row"><figure class="fig contain"><img src="images/2-Engineering/3-Electronics/antenna_tracker.png" alt="Auto-tracking Yagi mount." loading="lazy" /><figcaption>Auto-tracking Yagi mount.</figcaption></figure><figure class="fig contain"><img src="images/2-Engineering/3-Electronics/yagi-dl6wu-6el-868mhz.jpg" alt="6-element 868 MHz Yagi model." loading="lazy" /><figcaption>6-element 868 MHz Yagi model.</figcaption></figure></div>
+								<div class="fig-row"><figure class="fig contain"><img src="images/2-Engineering/3-Electronics/radiation3d.jpg" alt="Simulated 3D radiation pattern." loading="lazy" /><figcaption>Simulated 3D radiation pattern.</figcaption></figure><figure class="fig contain"><img src="images/2-Engineering/3-Electronics/radiation3d-2.jpg" alt="Radiation pattern, elevation and azimuth slices." loading="lazy" /><figcaption>Radiation pattern, elevation and azimuth slices.</figcaption></figure></div>
+								<div class="fig-row"><figure class="fig contain"><img src="images/2-Engineering/3-Electronics/multifq_plot.png" alt="Impedance and gain across the band." loading="lazy" /><figcaption>Impedance and gain across the band.</figcaption></figure><figure class="fig contain"><img src="images/2-Engineering/3-Electronics/antenna.png" alt="Antenna design sweeps." loading="lazy" /><figcaption>Antenna design sweeps.</figcaption></figure></div>
+
+								<h3>Telemetry GUI</h3>
+								<p>A custom GUI written in Processing shows the state machine, attitude, altitude, roll rate and ground track live, and sends
+								ground commands (arm, disarm, manual deploy) that the rocket only accepts in safe states.</p>
+								<figure class="fig contain"><img src="images/2-Engineering/3-Electronics/ground_station_v2.png" alt="Ground-station GUI." loading="lazy" /><figcaption>Ground-station GUI.</figcaption></figure>
+								<figure class="fig contain"><img src="images/2-Engineering/3-Electronics/gs/v1.png" alt="Ground station v1." loading="lazy" /><figcaption>Ground station v1.</figcaption></figure>
+
+							</article>
+						</div>
+					</div>
+				</section>
+
+			<!-- Footer -->
+				<footer id="site-footer">
+					<div class="container">
+						<div class="cols">
+							<section>
+								<h4>Quick links</h4>
+								<ul>
+									<li><a href="index.html">Home</a></li>
+									<li><a href="lnspace.html">LN_Space</a></li>
+									<li><a href="lnspace.html#vehicles">Vehicles</a></li>
+									<li><a href="studentteams.html">Student Teams</a></li>
+									<li><a href="international.html">International</a></li>
+									<li><a href="contact.html">About me</a></li>
+								</ul>
+							</section>
+							<section>
+								<h4><a href="engineering.html">Engineering</a></h4>
+								<ul>
+									<li><a href="gnc.html">GNC</a></li>
+									<li><a href="propulsion.html">Propulsion</a></li>
+									<li><a href="avionics.html">Avionics</a></li>
+									<li><a href="groundstation.html">Ground Station</a></li>
+									<li><a href="aerodynamics.html">Aerodynamics</a></li>
+									<li><a href="missionanalysis.html">Mission Analysis</a></li>
+									<li><a href="recovery.html">Recovery</a></li>
+								</ul>
+							</section>
+							<section>
+								<h4>Socials</h4>
+								<ul>
+									<li><a href="https://www.youtube.com/@LucaNaranza">YouTube</a></li>
+									<li><a href="https://www.instagram.com/ln__space/">Instagram</a></li>
+									<li><a href="https://www.linkedin.com/in/luca-naranza/">LinkedIn</a></li>
+									<li><a href="https://github.com/lucanaranza">GitHub</a></li>
+								</ul>
+							</section>
+							<section class="contact-form">
+								<h4>Contact me</h4>
+								<p>Internships, collaborations or questions about a project: write me here, I reply by email.</p>
+								<form action="https://formsubmit.co/naranza.website@gmail.com" method="POST">
+									<input type="hidden" name="_subject" value="New message from lucanaranza.github.io" />
+									<input type="hidden" name="_template" value="table" />
+									<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" />
+									<div class="row2">
+										<input type="text" name="name" placeholder="Name" required />
+										<input type="email" name="email" placeholder="Email address" required />
+									</div>
+									<textarea name="message" placeholder="Message" required></textarea>
+									<button type="submit">Send</button>
+								</form>
+							</section>
+						</div>
+						<div class="bottom">
+							<span>&copy; 2026 Luca Naranza &middot; LN_Space &middot; Design based on <a href="http://html5up.net">HTML5 UP</a></span>
+							<ul class="icons">
+								<li><a href="https://www.youtube.com/@LucaNaranza" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
+								<li><a href="https://www.instagram.com/ln__space/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+								<li><a href="https://www.linkedin.com/in/luca-naranza/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+								<li><a href="https://github.com/lucanaranza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+							</ul>
+						</div>
+					</div>
+				</footer>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.dropotron.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			<script src="assets/js/site.js"></script>
+
+	</body>
+</html>

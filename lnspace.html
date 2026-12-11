@@ -1,0 +1,178 @@
+<!DOCTYPE HTML>
+<!--
+	Based on Arcana by HTML5 UP (html5up.net | @ajlkn), CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>LN_Space Experimental Rocketry - Luca Naranza</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="LN_Space: an independent experimental rocketry programme with in-house motors, avionics, ground station and active control." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600;700&amp;display=swap" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+		<link rel="icon" type="image/png" href="images/0-Home/github.png">
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header">
+					<nav id="nav">
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li class="current"><a href="lnspace.html">LN_Space</a><ul><li><a href="lnspace.html">Programme</a></li><li><a href="lnspace.html#vehicles">Vehicles</a></li><li><a href="bvec1.html">BVEC I</a></li><li><a href="bvec2.html">BVEC II</a></li><li><a href="explorer1.html">Explorer I</a></li><li><a href="explorer2.html">Explorer II</a></li></ul></li>
+							<li><a href="engineering.html">Engineering</a><ul><li><a href="engineering.html">Overview</a></li><li><a href="gnc.html">GNC</a></li><li><a href="propulsion.html">Propulsion</a></li><li><a href="avionics.html">Avionics</a></li><li><a href="groundstation.html">Ground Station</a></li><li><a href="aerodynamics.html">Aerodynamics</a></li><li><a href="missionanalysis.html">Mission Analysis</a></li><li><a href="recovery.html">Recovery</a></li></ul></li>
+							<li><a href="studentteams.html">Student Teams</a></li>
+							<li><a href="international.html">International</a></li>
+							<li><a href="contact.html">About &amp; Contact</a></li>
+						</ul>
+					</nav>
+					<h1 class="brand"><a href="index.html" id="logo">Luca Naranza</a></h1>
+				</div>
+
+			<!-- Main -->
+				<section class="wrapper style1">
+					<div class="container">
+						<div id="content">
+							<article>
+
+								<header>
+									<h2>LN_Space Experimental Rocketry</h2>
+									<p>My independent programme: the projects I couldn't do inside a university team.</p>
+								</header>
+
+								<p>LN_Space is where I build experimental rockets end to end: in-house solid motors, my own flight software and avionics,
+								a self-built ground station and, next, active control. Each vehicle isolates one new thing to test, so a failure can be traced
+								to its cause, and every flight has a clear engineering objective rather than just altitude.</p>
+
+								<p>Every flight project is documented in a review series: <strong>PDR</strong> (design reasoning), <strong>CDR</strong> (technical report),
+								<strong>FRR</strong> (pre-flight checklist) and <strong>PFR</strong> (post-flight data). Code, CAD and documentation live in one repository,
+								so any vehicle can be rebuilt from the files, and each project gets a summary video.</p>
+
+								<div class="centered-title" id="vehicles">
+									<h2>Vehicles</h2>
+									<p>From the first flight to active control.</p>
+								</div>
+								<div class="vehicles">
+									
+									<div class="vehicle">
+										<a href="bvec1.html" style="border:0"><img src="images/1-LN_Space/0-Flight-Vehicles/BVEC1/launchhoriz.png" alt="BVEC I" loading="lazy" /></a>
+										<h3>BVEC I <span class="badge done">Flown</span></h3>
+										<p>Fully srad high-power rocket: motor, avionics, recovery and ground station. Logged apogee 190.7&nbsp;m, within ~20&nbsp;m of prediction.</p>
+										<a href="bvec1.html" class="button pill">View project</a>
+									</div>
+									
+									<div class="vehicle">
+										<a href="bvec2.html" style="border:0"><img src="images/1-LN_Space/0-Flight-Vehicles/BVEC2/front.jpg" alt="BVEC II" loading="lazy" /></a>
+										<h3>BVEC II <span class="badge">Spring 2027</span></h3>
+										<p>~400&nbsp;m passive vehicle that flies the new avionics, LoRa telemetry and ground station, and measures natural roll from fin misalignment.</p>
+										<a href="bvec2.html" class="button pill">View project</a>
+									</div>
+									
+									<div class="vehicle">
+										<a href="explorer1.html" style="border:0"><img src="images/2-Engineering/1-GNC/roll_control_development1.jpg" alt="Explorer I" loading="lazy" /></a>
+										<h3>Explorer I <span class="badge plan">Next</span></h3>
+										<p>The BVEC II airframe with movable fin tabs: the flight test of my BSc-thesis roll-control law.</p>
+										<a href="explorer1.html" class="button pill">View project</a>
+									</div>
+									
+									<div class="vehicle">
+										<div class="ph">IN DESIGN</div>
+										<h3>Explorer II <span class="badge plan">Early design</span></h3>
+										<p>Thrust-vector control for pitch and yaw, reusing the Explorer I avionics.</p>
+										<a href="explorer2.html" class="button pill">View project</a>
+									</div>
+								</div>
+
+								<div class="centered-title">
+									<h2>Engineering areas</h2>
+									<p>The subsystems behind every vehicle.</p>
+								</div>
+								<br />
+								<div class="area-tiles"><a class="area-tile" href="gnc.html"><img src="images/2-Engineering/1-GNC/roll_control_development1.jpg" alt="GNC" loading="lazy" /><span>GNC<small>Roll control, estimation, TVC</small></span></a><a class="area-tile" href="propulsion.html"><img src="images/2-Engineering/2-Propulsion/staticfire.jpg" alt="Propulsion" loading="lazy" /><span>Propulsion<small>KNSB motor and test stand</small></span></a><a class="area-tile" href="avionics.html"><img src="images/2-Engineering/3-Electronics/avionics_bvec2.jpg" alt="Avionics" loading="lazy" /><span>Avionics<small>Flight computer and software</small></span></a><a class="area-tile" href="groundstation.html"><img src="images/2-Engineering/3-Electronics/antenna_tracker.png" alt="Ground Station" loading="lazy" /><span>Ground Station<small>Tracking Yagi, LoRa, GUI</small></span></a><a class="area-tile" href="aerodynamics.html"><img src="images/2-Engineering/4-Aerodynamics/cfd-supersonic.jpg" alt="Aerodynamics" loading="lazy" /><span>Aerodynamics<small>CFD, drag and stability</small></span></a><a class="area-tile" href="missionanalysis.html"><img src="images/2-Engineering/5-Mission_Analysis/apogeeoptimization.jpg" alt="Mission Analysis" loading="lazy" /><span>Mission Analysis<small>Trajectory and dispersion</small></span></a><a class="area-tile" href="recovery.html"><img src="images/2-Engineering/6-Recovery/parachute.jpg" alt="Recovery" loading="lazy" /><span>Recovery<small>Deployment and descent</small></span></a></div>
+
+							</article>
+						</div>
+					</div>
+				</section>
+
+			<!-- Footer -->
+				<footer id="site-footer">
+					<div class="container">
+						<div class="cols">
+							<section>
+								<h4>Quick links</h4>
+								<ul>
+									<li><a href="index.html">Home</a></li>
+									<li><a href="lnspace.html">LN_Space</a></li>
+									<li><a href="lnspace.html#vehicles">Vehicles</a></li>
+									<li><a href="studentteams.html">Student Teams</a></li>
+									<li><a href="international.html">International</a></li>
+									<li><a href="contact.html">About me</a></li>
+								</ul>
+							</section>
+							<section>
+								<h4><a href="engineering.html">Engineering</a></h4>
+								<ul>
+									<li><a href="gnc.html">GNC</a></li>
+									<li><a href="propulsion.html">Propulsion</a></li>
+									<li><a href="avionics.html">Avionics</a></li>
+									<li><a href="groundstation.html">Ground Station</a></li>
+									<li><a href="aerodynamics.html">Aerodynamics</a></li>
+									<li><a href="missionanalysis.html">Mission Analysis</a></li>
+									<li><a href="recovery.html">Recovery</a></li>
+								</ul>
+							</section>
+							<section>
+								<h4>Socials</h4>
+								<ul>
+									<li><a href="https://www.youtube.com/@LucaNaranza">YouTube</a></li>
+									<li><a href="https://www.instagram.com/ln__space/">Instagram</a></li>
+									<li><a href="https://www.linkedin.com/in/luca-naranza/">LinkedIn</a></li>
+									<li><a href="https://github.com/lucanaranza">GitHub</a></li>
+								</ul>
+							</section>
+							<section class="contact-form">
+								<h4>Contact me</h4>
+								<p>Internships, collaborations or questions about a project: write me here, I reply by email.</p>
+								<form action="https://formsubmit.co/naranza.website@gmail.com" method="POST">
+									<input type="hidden" name="_subject" value="New message from lucanaranza.github.io" />
+									<input type="hidden" name="_template" value="table" />
+									<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" />
+									<div class="row2">
+										<input type="text" name="name" placeholder="Name" required />
+										<input type="email" name="email" placeholder="Email address" required />
+									</div>
+									<textarea name="message" placeholder="Message" required></textarea>
+									<button type="submit">Send</button>
+								</form>
+							</section>
+						</div>
+						<div class="bottom">
+							<span>&copy; 2026 Luca Naranza &middot; LN_Space &middot; Design based on <a href="http://html5up.net">HTML5 UP</a></span>
+							<ul class="icons">
+								<li><a href="https://www.youtube.com/@LucaNaranza" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
+								<li><a href="https://www.instagram.com/ln__space/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+								<li><a href="https://www.linkedin.com/in/luca-naranza/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+								<li><a href="https://github.com/lucanaranza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+							</ul>
+						</div>
+					</div>
+				</footer>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.dropotron.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			<script src="assets/js/site.js"></script>
+
+	</body>
+</html>

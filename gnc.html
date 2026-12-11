@@ -1,0 +1,152 @@
+<!DOCTYPE HTML>
+<!--
+	Based on Arcana by HTML5 UP (html5up.net | @ajlkn), CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>Guidance, Navigation &amp; Control - LN_Space</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Active roll control, attitude estimation, 6DOF simulation and thrust-vector control." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600;700&amp;display=swap" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+		<link rel="icon" type="image/png" href="images/0-Home/github.png">
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header">
+					<nav id="nav">
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="lnspace.html">LN_Space</a><ul><li><a href="lnspace.html">Programme</a></li><li><a href="lnspace.html#vehicles">Vehicles</a></li><li><a href="bvec1.html">BVEC I</a></li><li><a href="bvec2.html">BVEC II</a></li><li><a href="explorer1.html">Explorer I</a></li><li><a href="explorer2.html">Explorer II</a></li></ul></li>
+							<li class="current"><a href="engineering.html">Engineering</a><ul><li><a href="engineering.html">Overview</a></li><li><a href="gnc.html">GNC</a></li><li><a href="propulsion.html">Propulsion</a></li><li><a href="avionics.html">Avionics</a></li><li><a href="groundstation.html">Ground Station</a></li><li><a href="aerodynamics.html">Aerodynamics</a></li><li><a href="missionanalysis.html">Mission Analysis</a></li><li><a href="recovery.html">Recovery</a></li></ul></li>
+							<li><a href="studentteams.html">Student Teams</a></li>
+							<li><a href="international.html">International</a></li>
+							<li><a href="contact.html">About &amp; Contact</a></li>
+						</ul>
+					</nav>
+					<h1 class="brand"><a href="index.html" id="logo">Luca Naranza</a></h1>
+				</div>
+
+			<!-- Main -->
+				<section class="wrapper style1">
+					<div class="container">
+						<div id="content">
+							<article>
+
+								<header>
+									<h2>Guidance, Navigation &amp; Control</h2>
+									<p>From attitude estimation to active roll control, and next thrust-vector control.</p>
+								</header>
+
+								<h3>Active roll control</h3>
+								<p>The subject of my BSc thesis, flown on <a href="explorer1.html">Explorer I</a>. Roll is controlled by aerodynamic tabs with a
+								NACA profile on the fins. The control law was developed on a 2DOF Simulink model that includes realistic servo non-idealities,
+								with gain-scheduled PID controllers and a complementary-filter attitude estimator.</p>
+								<div class="fig-row"><figure class="fig contain"><img src="images/2-Engineering/1-GNC/roll_control_development1.jpg" alt="Fin with roll-control tab." loading="lazy" /><figcaption>Fin with roll-control tab.</figcaption></figure><figure class="fig contain"><img src="images/2-Engineering/1-GNC/simulink.jpg" alt="Roll-control loop in Simulink." loading="lazy" /><figcaption>Roll-control loop in Simulink.</figcaption></figure></div>
+
+								<h3>Navigation and estimation</h3>
+								<p>Off-the-shelf sensor fusion does not hold up on a rocket: accelerometers are unusable as a gravity reference under thrust,
+								and the magnetometer is distorted near the launch rail. I am writing my own phase-aware fusion, which changes what it
+								trusts depending on the flight phase.</p>
+								<div class="fig-row"><figure class="fig contain"><img src="images/2-Engineering/3-Electronics/avionics/Attitude.png" alt="Pitch, yaw and roll from logged data." loading="lazy" /><figcaption>Pitch, yaw and roll from logged data.</figcaption></figure><figure class="fig contain"><img src="images/2-Engineering/3-Electronics/mag_fit.png" alt="Magnetometer calibration fit." loading="lazy" /><figcaption>Magnetometer calibration fit.</figcaption></figure></div>
+
+								<h3>Simulation</h3>
+								<p>I am building a 6DOF simulator in Simulink (Aerospace Blockset), fed with drag coefficients from CFD and cross-checked
+								against OpenRocket.</p>
+
+								<h3>Thrust-vector control</h3>
+								<p>2-axis TVC for pitch and yaw on <a href="explorer2.html">Explorer II</a>, including a finless configuration where the vehicle is
+								aerodynamically unstable and the TVC has to reject all disturbances.</p>
+
+								<h3>At Skyward</h3>
+								<p>On the Skyward GNC team I work on the feed-forward of the pressurisation system that controls tank pressure during the
+								burn (<a href="studentteams.html">more</a>).</p>
+
+							</article>
+						</div>
+					</div>
+				</section>
+
+			<!-- Footer -->
+				<footer id="site-footer">
+					<div class="container">
+						<div class="cols">
+							<section>
+								<h4>Quick links</h4>
+								<ul>
+									<li><a href="index.html">Home</a></li>
+									<li><a href="lnspace.html">LN_Space</a></li>
+									<li><a href="lnspace.html#vehicles">Vehicles</a></li>
+									<li><a href="studentteams.html">Student Teams</a></li>
+									<li><a href="international.html">International</a></li>
+									<li><a href="contact.html">About me</a></li>
+								</ul>
+							</section>
+							<section>
+								<h4><a href="engineering.html">Engineering</a></h4>
+								<ul>
+									<li><a href="gnc.html">GNC</a></li>
+									<li><a href="propulsion.html">Propulsion</a></li>
+									<li><a href="avionics.html">Avionics</a></li>
+									<li><a href="groundstation.html">Ground Station</a></li>
+									<li><a href="aerodynamics.html">Aerodynamics</a></li>
+									<li><a href="missionanalysis.html">Mission Analysis</a></li>
+									<li><a href="recovery.html">Recovery</a></li>
+								</ul>
+							</section>
+							<section>
+								<h4>Socials</h4>
+								<ul>
+									<li><a href="https://www.youtube.com/@LucaNaranza">YouTube</a></li>
+									<li><a href="https://www.instagram.com/ln__space/">Instagram</a></li>
+									<li><a href="https://www.linkedin.com/in/luca-naranza/">LinkedIn</a></li>
+									<li><a href="https://github.com/lucanaranza">GitHub</a></li>
+								</ul>
+							</section>
+							<section class="contact-form">
+								<h4>Contact me</h4>
+								<p>Internships, collaborations or questions about a project: write me here, I reply by email.</p>
+								<form action="https://formsubmit.co/naranza.website@gmail.com" method="POST">
+									<input type="hidden" name="_subject" value="New message from lucanaranza.github.io" />
+									<input type="hidden" name="_template" value="table" />
+									<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" />
+									<div class="row2">
+										<input type="text" name="name" placeholder="Name" required />
+										<input type="email" name="email" placeholder="Email address" required />
+									</div>
+									<textarea name="message" placeholder="Message" required></textarea>
+									<button type="submit">Send</button>
+								</form>
+							</section>
+						</div>
+						<div class="bottom">
+							<span>&copy; 2026 Luca Naranza &middot; LN_Space &middot; Design based on <a href="http://html5up.net">HTML5 UP</a></span>
+							<ul class="icons">
+								<li><a href="https://www.youtube.com/@LucaNaranza" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
+								<li><a href="https://www.instagram.com/ln__space/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+								<li><a href="https://www.linkedin.com/in/luca-naranza/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+								<li><a href="https://github.com/lucanaranza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+							</ul>
+						</div>
+					</div>
+				</footer>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.dropotron.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			<script src="assets/js/site.js"></script>
+
+	</body>
+</html>

@@ -1,36 +1,37 @@
 <!DOCTYPE HTML>
 <!--
-	Arcana by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+	Based on Arcana by HTML5 UP (html5up.net | @ajlkn), CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>BVEC II — Luca Naranza</title>
+		<title>BVEC II - LN_Space</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="Luca Naranza — aerospace engineering portfolio: in-house solid rocket motors, flight avionics, GNC and the LN_Space experimental rocketry programme." />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="BVEC II: a ~400 m avionics test flight." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600;700&amp;display=swap" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<link rel="stylesheet" href="assets/css/custom.css" />
-		<link rel="icon" type="image/png" href="images/github.png">
+		<link rel="icon" type="image/png" href="images/0-Home/github.png">
 	</head>
 	<body class="is-preload">
 		<div id="page-wrapper">
 
 			<!-- Header -->
 				<div id="header">
-					<h1><a href="index.html" id="logo">Luca Naranza — Aerospace Engineering</a></h1>
 					<nav id="nav">
 						<ul>
 							<li><a href="index.html">Home</a></li>
-							<li class="current"><a href="bvec1.html">Projects</a><ul><li><a href="bvec1.html">BVEC I</a></li><li><a href="bvec2.html">BVEC II</a></li></ul></li>
-							<li><a href="propulsion.html">Propulsion</a></li>
-							<li><a href="avionics.html">Avionics</a></li>
+							<li class="current"><a href="lnspace.html">LN_Space</a><ul><li><a href="lnspace.html">Programme</a></li><li><a href="lnspace.html#vehicles">Vehicles</a></li><li><a href="bvec1.html">BVEC I</a></li><li><a href="bvec2.html">BVEC II</a></li><li><a href="explorer1.html">Explorer I</a></li><li><a href="explorer2.html">Explorer II</a></li></ul></li>
+							<li><a href="engineering.html">Engineering</a><ul><li><a href="engineering.html">Overview</a></li><li><a href="gnc.html">GNC</a></li><li><a href="propulsion.html">Propulsion</a></li><li><a href="avionics.html">Avionics</a></li><li><a href="groundstation.html">Ground Station</a></li><li><a href="aerodynamics.html">Aerodynamics</a></li><li><a href="missionanalysis.html">Mission Analysis</a></li><li><a href="recovery.html">Recovery</a></li></ul></li>
+							<li><a href="studentteams.html">Student Teams</a></li>
+							<li><a href="international.html">International</a></li>
 							<li><a href="contact.html">About &amp; Contact</a></li>
 						</ul>
 					</nav>
+					<h1 class="brand"><a href="index.html" id="logo">Luca Naranza</a></h1>
 				</div>
-
 
 			<!-- Main -->
 				<section class="wrapper style1">
@@ -44,6 +45,8 @@
 								</header>
 
 								<ul class="stats"><li><span class="value">~400 m</span><span class="label">target apogee</span></li><li><span class="value">~2.5 kg</span><span class="label">lift-off mass</span></li><li><span class="value">76 mm+</span><span class="label">diameter class</span></li><li><span class="value">Spring 2027</span><span class="label">target flight</span></li></ul>
+
+								<div class="fig-row"><figure class="fig"><img src="images/1-LN_Space/0-Flight-Vehicles/BVEC2/front.jpg" alt="BVEC II." loading="lazy" /><figcaption>BVEC II.</figcaption></figure><figure class="fig"><img src="images/1-LN_Space/0-Flight-Vehicles/BVEC2/side_view.jpg" alt="Fin can and aft section." loading="lazy" /><figcaption>Fin can and aft section.</figcaption></figure></div>
 
 								<h3>Why a passive rocket first</h3>
 								<p>BVEC II has the same size and performance class as Explorer I, my active roll-control rocket, but no control surfaces.
@@ -61,10 +64,15 @@
 								<h3>Key design choices</h3>
 								<table class="spec">
 									<tr><th>Motor</th><td>Optimised version of the BVEC I KNSB motor, characterised over 6 static fires (<a href="propulsion.html">details</a>).</td></tr>
-									<tr><th>Recovery</th><td>BVEC I system reused: it flew and worked exactly as programmed.</td></tr>
+									<tr><th>Recovery</th><td>BVEC I system reused: it flew and worked exactly as programmed (<a href="recovery.html">details</a>).</td></tr>
 									<tr><th>Avionics</th><td>Carrier PCB for breakout modules, ICM-20948 IMU and MS5611 barometer at 100&nbsp;Hz, in-house phase-aware sensor fusion.</td></tr>
 									<tr><th>Telemetry</th><td>868&nbsp;MHz LoRa, 45-byte binary packet at 20&nbsp;Hz, with tens of dB of link margin at 1&nbsp;km.</td></tr>
 								</table>
+
+								<figure class="fig contain"><img src="images/1-LN_Space/0-Flight-Vehicles/BVEC2/openrocket.jpg" alt="OpenRocket model." loading="lazy" /><figcaption>OpenRocket model.</figcaption></figure>
+								<figure class="fig contain"><img src="images/1-LN_Space/0-Flight-Vehicles/BVEC2/section.png" alt="Internal layout." loading="lazy" /><figcaption>Internal layout.</figcaption></figure>
+								<div class="fig-row"><figure class="fig contain"><img src="images/1-LN_Space/0-Flight-Vehicles/BVEC2/gopro_detail.png" alt="Onboard camera mount." loading="lazy" /><figcaption>Onboard camera mount.</figcaption></figure><figure class="fig contain"><img src="images/1-LN_Space/0-Flight-Vehicles/BVEC2/montecarlo.jpg" alt="Landing spread, fixed wind." loading="lazy" /><figcaption>Landing spread, fixed wind.</figcaption></figure></div>
+								<div class="fig-row"><figure class="fig contain"><img src="images/2-Engineering/3-Electronics/state_machine.png" alt="Flight state machine." loading="lazy" /><figcaption>Flight state machine.</figcaption></figure><figure class="fig contain"><img src="images/2-Engineering/3-Electronics/radiation3d.jpg" alt="Simulated radiation pattern of the 868 MHz Yagi." loading="lazy" /><figcaption>Simulated radiation pattern of the 868 MHz Yagi.</figcaption></figure></div>
 
 								<p>The design is documented in a formal review series (PDR, CDR, FRR and post-flight report).</p>
 
@@ -73,49 +81,69 @@
 					</div>
 				</section>
 
-
 			<!-- Footer -->
-				<div id="footer">
+				<footer id="site-footer">
 					<div class="container">
-						<div class="row">
-							<section class="col-4 col-6-narrower col-12-mobilep">
-								<h3>Projects</h3>
-								<ul class="links">
-									<li><a href="bvec1.html">BVEC I — flown</a></li>
-									<li><a href="bvec2.html">BVEC II — in development</a></li>
-								</ul>
-							</section>
-							<section class="col-4 col-6-narrower col-12-mobilep">
-								<h3>Engineering</h3>
-								<ul class="links">
-									<li><a href="propulsion.html">Solid propulsion</a></li>
-									<li><a href="avionics.html">Avionics &amp; ground station</a></li>
-								</ul>
-							</section>
-							<section class="col-4 col-12-narrower">
-								<h3>Let's connect</h3>
-								<ul class="links">
-									<li><a href="mailto:lucanaranza@gmail.com">lucanaranza@gmail.com</a></li>
-									<li><a href="https://www.linkedin.com/in/luca-naranza/">LinkedIn</a></li>
+						<div class="cols">
+							<section>
+								<h4>Quick links</h4>
+								<ul>
+									<li><a href="index.html">Home</a></li>
+									<li><a href="lnspace.html">LN_Space</a></li>
+									<li><a href="lnspace.html#vehicles">Vehicles</a></li>
+									<li><a href="studentteams.html">Student Teams</a></li>
+									<li><a href="international.html">International</a></li>
 									<li><a href="contact.html">About me</a></li>
 								</ul>
 							</section>
+							<section>
+								<h4><a href="engineering.html">Engineering</a></h4>
+								<ul>
+									<li><a href="gnc.html">GNC</a></li>
+									<li><a href="propulsion.html">Propulsion</a></li>
+									<li><a href="avionics.html">Avionics</a></li>
+									<li><a href="groundstation.html">Ground Station</a></li>
+									<li><a href="aerodynamics.html">Aerodynamics</a></li>
+									<li><a href="missionanalysis.html">Mission Analysis</a></li>
+									<li><a href="recovery.html">Recovery</a></li>
+								</ul>
+							</section>
+							<section>
+								<h4>Socials</h4>
+								<ul>
+									<li><a href="https://www.youtube.com/@LucaNaranza">YouTube</a></li>
+									<li><a href="https://www.instagram.com/ln__space/">Instagram</a></li>
+									<li><a href="https://www.linkedin.com/in/luca-naranza/">LinkedIn</a></li>
+									<li><a href="https://github.com/lucanaranza">GitHub</a></li>
+								</ul>
+							</section>
+							<section class="contact-form">
+								<h4>Contact me</h4>
+								<p>Internships, collaborations or questions about a project: write me here, I reply by email.</p>
+								<form action="https://formsubmit.co/naranza.website@gmail.com" method="POST">
+									<input type="hidden" name="_subject" value="New message from lucanaranza.github.io" />
+									<input type="hidden" name="_template" value="table" />
+									<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" />
+									<div class="row2">
+										<input type="text" name="name" placeholder="Name" required />
+										<input type="email" name="email" placeholder="Email address" required />
+									</div>
+									<textarea name="message" placeholder="Message" required></textarea>
+									<button type="submit">Send</button>
+								</form>
+							</section>
+						</div>
+						<div class="bottom">
+							<span>&copy; 2026 Luca Naranza &middot; LN_Space &middot; Design based on <a href="http://html5up.net">HTML5 UP</a></span>
+							<ul class="icons">
+								<li><a href="https://www.youtube.com/@LucaNaranza" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
+								<li><a href="https://www.instagram.com/ln__space/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+								<li><a href="https://www.linkedin.com/in/luca-naranza/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+								<li><a href="https://github.com/lucanaranza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+							</ul>
 						</div>
 					</div>
-
-					<ul class="icons">
-						<li><a href="https://www.youtube.com/@LucaNaranza" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
-						<li><a href="https://www.instagram.com/ln__space/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-						<li><a href="https://github.com/lucanaranza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						<li><a href="https://www.linkedin.com/in/luca-naranza/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-					</ul>
-
-					<div class="copyright">
-						<ul class="menu">
-							<li>&copy; Luca Naranza 2026</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-						</ul>
-					</div>
-				</div>
+				</footer>
 
 		</div>
 
@@ -126,6 +154,7 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/site.js"></script>
 
 	</body>
 </html>
